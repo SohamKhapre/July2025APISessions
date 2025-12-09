@@ -1,0 +1,8 @@
+{
+    "firstName": "{{firstName}}",
+    "lastName": "{{lastName}}",
+    "email": "{{email}}",
+    "phone": "9876543210",
+    "country": "India",
+    "city": "Pune"
+}
